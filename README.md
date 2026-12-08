@@ -74,13 +74,9 @@ select CurseForge version, scroll to All the Mods 10 or ATM10 and click ok, noth
 
 wait a while for the crazy windows to do their thing until you have this
 
-<img width="814" height="647" alt="image" src="https://github.com/user-attachments/assets/334283d3-93a6-4db7-a509-f292b4cc5c7a" />
+<img width="815" height="648" alt="image" src="https://github.com/user-attachments/assets/955483ea-bf32-466c-82ab-86942064b021" />
 
-when finished, click it and there you go, minecraft for the masses
-
-<img width="817" height="655" alt="image" src="https://github.com/user-attachments/assets/e063e2f0-4229-4a71-8582-4ab4f5532ccd" />
-
-please ask me if you need anything else
+when finished, click it and there you go, please ask me if you need anything else
 
 <!--- eng: this is the link for a fun character creation website quiz [www.easydamus.com](https://www.easydamus.com/character.html)
 pt: e a tradução que eu fiz desse site [que personagem de D&D é voce?](https://danielmachadomendes.github.io/character_translated.html) --->

@@ -2,7 +2,7 @@ website for my personal stuff and also another public stuff
 
 join our discord server [work in progress]
 
-our minecraft server 13.48.10.204:25565
+our minecraft server 158.179.219.243:25565
 
 #1.  if you paid for minecraft, just use your Minecraft Laucher
 
@@ -17,6 +17,16 @@ fill it with the ip and the name you want for it
 and join whenever
 
 <img width="863" height="522" alt="image" src="https://github.com/user-attachments/assets/98054fd4-ceab-4a9e-9019-c3a645cf6433" />
+
+when you join for the first time please make sure you register your password in the in-game chat
+
+/register YourStrongPassword YourStrongPassword
+
+disconnect and rejoin the server to verify that movement stays locked until you authenticate with 
+
+/login YourStrongPassword.
+
+your character cannot move or open containers at spawn before logging in
 
 #2. if you paid for minecraft the next step is NOT needed, just use your Minecraft Laucher
 

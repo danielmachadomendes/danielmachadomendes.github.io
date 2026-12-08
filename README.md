@@ -54,13 +54,13 @@ add the name of the offline account and click ok, congrats you created your offl
 
 <img width="443" height="220" alt="image" src="https://github.com/user-attachments/assets/2fbb6b1e-c687-4f30-a4af-067ede257026" />
 
-now lets install minecraft with the version 1.21.11, click add instance
+now lets install minecraft with ATM10 and the version 1.21.11, click add instance
 
 <img width="816" height="649" alt="image" src="https://github.com/user-attachments/assets/8e687b97-da88-44f5-a1f3-be0c2479313e" />
 
-select the version and click ok, nothing more and nothing less
+select CurseForge version, scroll to All the Mods 10 or ATM10 and click ok, nothing more and nothing less
 
-<img width="739" height="484" alt="image" src="https://github.com/user-attachments/assets/23ddcebe-7e55-41a1-9ab4-e997161a0cc3" />
+<img width="812" height="640" alt="image" src="https://github.com/user-attachments/assets/bb40ab7e-79c6-48f9-ba6b-b00cd55cc003" />
 
 wait a while for the crazy windows to do their thing until you have this
 

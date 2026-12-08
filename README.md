@@ -20,13 +20,21 @@ and join whenever
 
 #2. if you paid for minecraft the next step is NOT needed, just use your Minecraft Laucher
 
-if you do not have paid for minecraft, click here [PrismLauncher-Windows-MSVC-Setup-10.0.5.exe](https://github.com/Diegiwg/PrismLauncher-Cracked/releases/download/10.0.5/PrismLauncher-Windows-MSVC-Setup-10.0.5.exe)
+if you do not have paid for minecraft, click here [PrismLauncher-Windows-MSVC-Setup-10.0.5.exe](https://github.com/Diegiwg/PrismLauncher-Cracked/releases/download/12.0.0/PrismLauncher-Windows-MSVC-Setup-12.0.0.exe)
 
 download the laucher
 
 <img width="1919" height="387" alt="image" src="https://github.com/user-attachments/assets/bc4311fe-0997-4370-ac66-a3e3ddf46500" />
 
-click next, next, install
+click next, next, install (you might need to click "More info" and then )
+
+<img width="543" height="509" alt="image" src="https://github.com/user-attachments/assets/634bb051-83ce-4e00-a305-9f3f2a91b9ef" />
+
+(after you click "More info" then "Run anyway")
+
+<img width="545" height="515" alt="image" src="https://github.com/user-attachments/assets/77ae4391-0180-47df-a974-40fccadc7737" />
+
+click next, next, next and finish
 
 <img width="508" height="400" alt="image" src="https://github.com/user-attachments/assets/9e3dbc82-73ed-4a66-965f-25455752af32" />
 
